@@ -3,7 +3,7 @@
 
 Offline Minecraft launcher — Fabric, FPS boost, Purpur/Spigot, **Discord Rich Presence**.
 
-![Bacon](bacon.png)
+![Panel](panel.png)
 
 ## Funkciók
 
