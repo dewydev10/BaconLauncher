@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # BaconLauncher
 Minecraft Open source cracked launcher
 =======
@@ -32,16 +32,7 @@ chmod +x run.sh && ./run.sh
 
 Opcionális: Developer Portal → Rich Presence → Art Assets → tölts fel `bacon` és `minecraft` képeket.
 
-## Weboldal
-
-```bash
-xdg-open WEBSITE/index.html
-```
-
-Vagy a launcherben: Beállítások → Weboldal megnyitása.
-
 ## Követelmények
 
 - Python 3.10+, Java 17+
 - Discord desktop (Rich Presence-hez)
->>>>>>> a111b64 (Első commit)
