@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bacon Launcher — Offline Minecraft, FPS Boost</title>
+  <meta name="description" content="Bacon Launcher: Egyszerű Minecraft indító Fabric támogatással és FPS optimalizációval." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="glow glow-a"></div>
+  <div class="glow glow-b"></div>
+
+  <nav class="nav">
+    <a href="#" class="logo">
+      <img src="../bacon.png" alt="" width="36" height="36" />
+      <span>Bacon Launcher</span>
+    </a>
+    <div class="nav-links">
+      <a href="#miert">Miért jó?</a>
+      <a href="#funkciok">Funkciók</a>
+      <a href="#panel">Launcher</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">v1.2 · Offline · Fabric · FPS Boost</p>
+      <h1>A gyors és egyszerű<br /><span class="grad">Minecraft launcher</span></h1>
+      <p class="lead">
+        Gyors indítás, Fabric támogatás, FPS növelő beállítások és szerverkezelés — minden egy helyen.
+      </p>
+      <div class="hero-cta">
+        <a href="#letoltes" class="btn btn-primary">Letöltés</a>
+        <a href="#panel" class="btn btn-ghost">Nézd meg 3D-ben</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>Gyors</strong><span>Indítás</span></li>
+        <li><strong>9+</strong><span>FPS mod</span></li>
+        <li><strong>∞</strong><span>Offline játék</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-visual" id="panel">
+      <div class="scene" id="scene">
+        <div class="panel-3d" id="panel3d">
+          <div class="panel-shine"></div>
+          <img src="panel.png" alt="Bacon Launcher felület" draggable="false" />
+        </div>
+        <div class="panel-shadow"></div>
+      </div>
+      <p class="panel-hint">Mozgasd az egeret — a panel követi 3D-ben</p>
+    </div>
+  </header>
+
+  <section id="miert" class="section">
+    <h2>Miért a Bacon Launcher?</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="card-icon">🥓</div>
+        <h3>Offline, azonnal</h3>
+        <p>Csak egy felhasználónév kell. A játék azonnal indul egyjátékos módban vagy offline szervereken.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">⚡</div>
+        <h3>FPS Boost csomag</h3>
+        <p>Beépített optimalizáló modok (pl. Sodium, Lithium) az akadásmentes játékélményért.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🎮</div>
+        <h3>Mod támogatás</h3>
+        <p>Könnyen kezelhető Fabric kliens, amivel saját .jar modokat is használhatsz.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🖥️</div>
+        <h3>Szerverkezelés</h3>
+        <p>Saját szerver indítása és kezelése egyszerűen, közvetlenül a launcherből.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🎨</div>
+        <h3>Letisztult felület</h3>
+        <p>Átlátható, modern kezelőfelület felesleges bonyodalmak nélkül.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="funkciok" class="section section-alt">
+    <h2>Mit tud pontosan?</h2>
+    <div class="feature-grid">
+      <div class="feature">
+        <span class="tag">Játék</span>
+        <h4>Verzióválasztó</h4>
+        <p>Hivatalos verziók kezelése, RAM beállítása és egyedi indítási paraméterek.</p>
+      </div>
+      <div class="feature">
+        <span class="tag">Modok</span>
+        <h4>Teljesítmény csomag</h4>
+        <p>A legfontosabb teljesítményt javító modok telepítése egyetlen kattintással.</p>
+      </div>
+      <div class="feature">
+        <span class="tag">Szerver</span>
+        <h4>Szerver indító</h4>
+        <p>Purpur vagy Spigot szerverek futtatása helyi hálózaton vagy port forwarddal.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="letoltes" class="section cta-section">
+    <h2>Készen állsz?</h2>
+    <p>Futtasd a launchert Linuxon vagy Windows-on — Java 17+ ajánlott.</p>
+    <pre class="code">chmod +x run.sh && ./run.sh</pre>
+    <p class="fine">Adatok: <code>~/.config/bacon-launcher/</code> · Minecraft: <code>~/.minecraft</code></p>
+  </section>
+
+  <footer class="footer">
+    <img src="../bacon.png" alt="" width="28" height="28" />
+    <span>Bacon Launcher · Nem hivatalos · Jó játékot 🥓</span>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

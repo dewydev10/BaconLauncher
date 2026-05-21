@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Bacon Launcher
+Comment=Offline Minecraft launcher — nincs Microsoft login
+Exec=/home/dewy/Asztal/BaconAI/run.sh
+Icon=/home/dewy/Asztal/BaconAI/bacon.png
+Terminal=false
+Categories=Game;
+StartupWMClass=Bacon Launcher
