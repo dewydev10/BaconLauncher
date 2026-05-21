@@ -1,7 +1,4 @@
 
-# BaconLauncher
-Minecraft Open source cracked launcher
-=======
 # Bacon Launcher
 
 Offline Minecraft launcher — Fabric, FPS boost, Purpur/Spigot, **Discord Rich Presence**.
